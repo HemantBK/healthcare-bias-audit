@@ -1,0 +1,28 @@
+# Virtual environment
+fairness-env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (auto-downloaded by AIF360)
+data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large model artifacts (optional -- uncomment to exclude from git)
+# models/*.pkl

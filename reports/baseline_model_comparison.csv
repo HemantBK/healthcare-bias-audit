@@ -1,0 +1,4 @@
+Model,Accuracy,Balanced Accuracy,Disparate Impact,Statistical Parity Diff,Equal Opportunity Diff,Average Odds Diff,Theil Index,Positive Predictive Parity,FP/FN Ratio (Unpriv),FP/FN Ratio (Priv),Between-Group Gen. Entropy,TPR (Unprivileged),TPR (Privileged),FPR (Unprivileged),FPR (Privileged),AUC-ROC
+Logistic Regression,0.8416,0.6908,0.3459,-0.1137,-0.1868,-0.1123,0.1176,-0.1104,0.2477,0.3335,0.0001,0.2878,0.4746,0.0263,0.064,0.8544
+Gradient Boosting,0.8391,0.7131,0.3875,-0.1287,-0.1845,-0.1168,0.1114,-0.1221,0.4241,0.5338,0.0,0.355,0.5395,0.0407,0.0898,0.8539
+XGBoost,0.8304,0.7061,0.3714,-0.1391,-0.188,-0.1258,0.1155,-0.0994,0.4391,0.6271,0.0,0.3483,0.5363,0.0426,0.1062,0.8358

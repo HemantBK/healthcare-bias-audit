@@ -1,0 +1,30 @@
+# Core
+pandas>=2.2.0
+numpy>=1.26.0
+scipy>=1.14.0
+scikit-learn>=1.5.0
+xgboost>=2.1.0
+
+# Fairness
+aif360[all]>=0.6.1
+fairlearn>=0.13.0
+aequitas>=1.0.0
+
+# Explainability
+shap>=0.51.0
+lime>=0.2.0.1
+
+# Dashboard
+streamlit>=1.55.0
+plotly>=5.24.0
+
+# Visualization
+matplotlib>=3.9.0
+seaborn>=0.13.0
+
+# Ethics & Docs
+deon>=0.4.0
+
+# Optional
+shapash>=2.7.0
+imbalanced-learn>=0.12.0
